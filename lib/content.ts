@@ -43,7 +43,8 @@ export const marqueeRows: Magnet[][] = [
  *  Earlier options: ["Good things", "take time"], ["late.", "but worth the wait"]. */
 export const hero = {
   lines: ["We nap.", "Apps snap."],
-  tagline: "A chill little studio making fast travel apps: Flightpoints, Roompoints and SeatMap.",
+  /** Two lines, broken after the colon. */
+  tagline: ["A chill little studio making fast travel apps:", "Flightpoints, Roompoints and SeatMap."],
   primary: { label: "See our products", href: "#products" },
   secondary: { label: "We're hiring", href: "/careers" },
 };

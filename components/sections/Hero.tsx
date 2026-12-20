@@ -55,8 +55,10 @@ export function Hero() {
             {hero.lines[1]}
           </span>
         </h1>
-        <p className="mx-auto my-[30px] text-xl leading-8 text-black/70 max-[645px]:my-[15px] max-[645px]:text-lg max-[500px]:my-[10px] max-[500px]:text-base">
-          {hero.tagline}
+        <p className="mx-auto my-[30px] text-xl leading-8 text-black/70 max-[645px]:my-[15px] max-[645px]:text-lg max-[500px]:my-[10px] max-[500px]:text-base max-[380px]:text-[14.5px] max-[380px]:leading-7">
+          {hero.tagline[0]}
+          <br />
+          {hero.tagline[1]}
         </p>
         <div className="flex flex-wrap items-center justify-center gap-3">
           <a
